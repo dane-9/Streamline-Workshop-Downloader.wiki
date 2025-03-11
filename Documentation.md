@@ -207,15 +207,17 @@ Access settings by clicking the gear icon in the top bar.
 
 **SteamCMD vs. SteamWebAPI: When to Use Each**
 
+Introduction: SteamCMD is the default and will work for all games found here: https://steamdb.info/sub/17906/apps/ using the *anonymous* login. If games are not found in that list, the application defaults to SteamWebAPI, however this does not mean that it will work as the SteamWebAPI has a ton of restrictions. SteamCMD however, will work for most steam games *if you own them on an account* and log in using said account. 
+
 - **SteamCMD:**
   - **When Anonymous Login Works:** Some games allow mods to be downloaded without verifying game ownership. For example, games like *Kenshi* have enabled anonymous downloads so even non-Steam users can access mod content.
   - **When Login Is Required:** Many games restrict Workshop content to verified owners, so you'll need to log in with a Steam account that owns the game.
-  - **Advantages:** More reliable downloads, handles large files better.
+  - **Advantages:** More reliable downloads, handles large files better, Works for most Steam games.
   - **Limitations:** Some games block SteamCMD access entirely and it requires more disk space during the download process.
 
 - **SteamWebAPI:**
   - **Advantages:** More direct download process, doesn’t require temporary storage space, and works for some games that SteamCMD does not work for at all.
-  - **Limitations:** File size restrictions, some files may be inaccessible, and it cannot access age-restricted content.
+  - **Limitations:** Works for a small amount of games, has File size restrictions, most files will be inaccessible to download, and it cannot access age-restricted content at all.
 
 **Neither Method Is Perfect**, and some Workshop content cannot be downloaded by either method due to publisher restrictions.
 
